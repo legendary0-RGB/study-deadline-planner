@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Reading summary",
+    "course": "Open Source",
+    "deadline": "2027-01-02",
+    "priority": "medium",
+    "completed": false
+  },
+  {
+    "title": "Lab report",
+    "course": "Operating Systems",
+    "deadline": "2027-01-04",
+    "priority": "high",
+    "completed": false
+  },
+  {
+    "title": "Review notes",
+    "course": "Open Source",
+    "deadline": "2027-01-04",
+    "priority": "low",
+    "completed": false
+  },
+  {
+    "title": "Practice exercises",
+    "course": "Data Structures",
+    "deadline": "2027-01-08",
+    "priority": "medium",
+    "completed": false
+  },
+  {
+    "title": "Git setup",
+    "course": "Open Source",
+    "deadline": "2027-01-03",
+    "priority": "high",
+    "completed": true
+  }
+]
